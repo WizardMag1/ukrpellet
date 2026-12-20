@@ -1,11 +1,14 @@
 {
   "diesel_uah_per_l": 92.73,
   "effective_date": "2026-12-19",
-  "checked_date": "2026-12-19",
+  "checked_date": "2026-12-20",
   "source": "index.minfin.com.ua/markets/fuel/ (середня ціна ДП на АЗС України)",
   "market": {
     "price": 89.78,
     "date": "2026-12-18"
   },
-  "pending_decrease": null
+  "pending_decrease": {
+    "since": "2026-12-20",
+    "highest_seen": 89.78
+  }
 }
